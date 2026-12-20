@@ -348,7 +348,7 @@ Whether it is through running a business, participating in the gang scene, creat
 
 **Section 13**
 
-*[INSERT GANG IMAGE]*
+![S13](https://imgur.com/Ebbp9Tt.png)
 
 ### **Business of the Season**
 
@@ -364,9 +364,9 @@ xJordanMckenzie \- [https://www.twitch.tv/xjordanmckenzie](https://www.twitch.tv
 
 ### **Government Department of the Season**
 
-*[INSERT DEPARTMENT NAME]*
+General Duties
 
-*[INSERT GOVERNMENT DEPARTMENT IMAGE]*
+![General Duties](https://imgur.com/1jFpU6c.png)
 
 ## **Final Thoughts**
 
