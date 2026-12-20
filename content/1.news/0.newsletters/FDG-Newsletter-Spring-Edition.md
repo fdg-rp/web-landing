@@ -358,13 +358,13 @@ Whether it is through running a business, participating in the gang scene, creat
 
 ### **Content Creator of the Season**
 
-xJordanMckenzie \- [https://www.twitch.tv/xjordanmckenzie](https://www.twitch.tv/xjordanmckenzie)
+**xJordanMckenzie \- [https://www.twitch.tv/xjordanmckenzie](https://www.twitch.tv/xjordanmckenzie)**
 
 ![xJordanMckenzie](https://imgur.com/siAbVFz.png)
 
 ### **Government Department of the Season**
 
-General Duties
+**General Duties**
 
 ![General Duties](https://imgur.com/1jFpU6c.png)
 
