@@ -1,10 +1,10 @@
-# **FDG Newsletter \- Spring Edition**
+# **FDG Newsletter  Spring Edition**
 
 ![Newsletter Banner](https://i.imgur.com/UVZxSfF.png)
 
 ## **Introduction**
 
-Hello everyone (a bit late but), welcome back to our fourth FDG seasonal newsletter of 2026\!
+Hello everyone (a bit late but), welcome back to our fourth FDG seasonal newsletter of 2026
 
 Spring has been an absolutely massive season for Fat Duck Gaming, with some of the most substantial overhauls to existing systems we have seen throughout the year, alongside the introduction of entirely new activities.
 
@@ -17,6 +17,23 @@ As always, a massive thank you goes to everyone who continues to contribute to F
 - Dog & Bailey
 
 ## **🦆 A Note from Leadership**
+
+As we wrap up 2026, we wanted to take a moment to look back on the year and say thank you.
+
+It's been a big year for Fat Duck Gaming. Across the seasons we've had the Hunting and Fishing overhaul, the Chop Shop expansion, the Fire System, Smash & Grab, the Trucking overhaul, Skill Rewards, the FDG Portal and plenty more in between. None of that happens without people putting in the hours behind the scenes.
+
+One thing that really stood out this year is how much development picked up, especially in the second half. Across all of our repositories, including the web side, the team made 7,315 commits between 1 January and 20 December, compared with 6,589 in all of 2025. From 1 July to 20 December alone there were 4,288 commits, up about 60% on the same stretch last year. That work came from 34 contributors.
+
+A special shout-out goes to **kn0pee** for the significant effort put into the development of FDG this year, not only enhancing activities across the server, but also streamlining our developer and framework capabilities so the whole team can build and ship more effectively.
+
+To our developers, thank you. A lot of what you do never makes a changelog, and the server is better for it. To our staff, admins and support team, thank you for the tickets, the reports, the events and the hours you put in so everyone else can play. And to everyone in the community who logs on, roleplays, runs a business, joins a department or just hangs out with mates: thank you. FDG is what it is because you keep showing up.
+
+Merry Christmas and happy holidays from all of us. We're looking forward to 2027.
+
+sutto  
+— FDG Leadership
+
+![LT](https://cdn.fatduckgaming.com/assets/activities/thanksfor2026.png)
 
 ## **Community Stats**
 
@@ -80,7 +97,7 @@ This update has created an entirely new avenue for creativity across FDG and giv
 
 Massive shoutout to everyone involved in the creation of the interiors and furniture.
 
-### **📱 QuackOS \- Phone Overhaul 📱**
+### **📱 QuackOS  Phone Overhaul 📱**
 
 ![QuackOS](https://imgur.com/J5KLtXe.png)
 
@@ -358,7 +375,7 @@ Whether it is through running a business, participating in the gang scene, creat
 
 ### **Content Creator of the Season**
 
-**xJordanMckenzie \- [https://www.twitch.tv/xjordanmckenzie](https://www.twitch.tv/xjordanmckenzie)**
+**xJordanMckenzie  [https://www.twitch.tv/xjordanmckenzie](https://www.twitch.tv/xjordanmckenzie)**
 
 ![xJordanMckenzie](https://imgur.com/siAbVFz.png)
 
