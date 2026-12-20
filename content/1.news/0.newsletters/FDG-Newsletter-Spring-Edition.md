@@ -1,3 +1,7 @@
+---
+description: "FDG's Spring 2026 newsletter: Quack Dispatch 2.0, customisable housing, QuackOS, mechanic overhaul, sports activities and Halloween 2026."
+---
+
 # **FDG Newsletter  Spring Edition**
 
 ![Newsletter Banner](https://i.imgur.com/UVZxSfF.png)
