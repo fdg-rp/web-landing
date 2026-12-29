@@ -1,10 +1,8 @@
 ---
-description: "A light-hearted incident report on the December 2026 outages that started when kn0pee left for holiday: what broke, the fallout and lessons learned."
+description: "A light-hearted look back at the run of outages that started when kn0pee boarded a plane for his US holiday: what broke, what broke next, and what broke after that."
 ---
 
 # Incident Report: Home Alone, Server Edition
-
-A light-hearted look back at the run of outages that started the moment our Chief, kn0pee, boarded a plane for his US holiday: what broke, what broke next, and what broke after that.
 
 ## Summary
 
@@ -34,11 +32,11 @@ In mid-December, kn0pee headed off to the United States for a well-earned break.
 
 ## Resolution
 
-The recovery crew set up camp in a voice channel and stayed there for more than 12 hours. A lot of that time was spent waiting, either for the hosting provider to finish another step or for the devs and kn0pee to give the OK on a change. We'd like the record to show that sitting in a voice call staring at a progress bar is still helping. It was very supportive staring.
+The recovery crew set up camp in a voice channel and stayed there for more than 12 hours. A lot of that time was spent waiting, either for the hosting provider to finish another step or for Dev and kn0pee to give the OK on a change. We'd like the record to show that sitting in a voice call staring at a progress bar is still helping. It was very supportive staring.
 
 Our hosting provider gave up their Boxing Day too, wiping and rebuilding the machine and wrestling the replacement server into shape. Meanwhile, over in the US, kn0pee was supposed to be on holiday and was also unwell, yet he kept answering messages and approving changes whenever the time difference allowed.
 
-Then, at a crucial moment, the voice channel went quiet. kn0pee, sick and several time zones away, had very reasonably fallen asleep. With the person who normally gives the OK out cold, sutto and Luke looked at each other (figuratively, it was a voice call) and said what every great engineering decision begins with: "Stuff it, let's just try it." Against all odds and every best practice, it worked.
+Then, at a crucial moment, the voice channel went quiet. kn0pee, sick and several time zones away, had very reasonably fallen asleep. With the person who normally gives the OK out cold, sutto and Luke looked at each other (figuratively, it was a voice call) and said what every great engineering decision begins with: "Stuff it, we can do this." Against all odds and every best practice, it worked.
 
 kn0pee eventually woke up, rejoined, and helped finish the job, and at around 3:00 AM on 27 Dec FDG was live again. Players returned, cities filled up again, and everyone finally got to go to bed.
 
@@ -57,3 +55,5 @@ kn0pee eventually woke up, rejoined, and helped finish the job, and at around 3:
 It was a rough run, but FDG came out the other side on fresh hardware and a fresh artifact, and those spikes are gone. Thank you to the community for sticking with us through every restart. Thank you to our hosting provider for working through Boxing Day, to Luke for backing the "let's just try it" plan, and to everyone who spent 12+ hours in that voice channel instead of with their families, friends and kids.
 
 kn0pee, thanks for helping while you were sick and supposed to be off. The nap was well earned.
+
+— sutto
